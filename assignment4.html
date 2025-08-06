@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Assignment 4 - Made for Designers</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      color: #333;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: url('./images/yk.jpeg') no-repeat center/cover;
+      padding: 150px 20px;
+      text-align: center;
+      color: white;
+      position: relative;
+      
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background-color: rgba(0, 0, 0, 0.6);
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero h1 {
+      font-size: 3em;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      font-size: 1.1em;
+      margin-bottom: 20px;
+       max-width: 850px;
+      margin: 0 auto 20px;
+      font-size: medium;
+      color: rgb(153, 148, 148);
+    }
+
+    .hero a {
+      display: inline-block;
+      padding: 12px 25px;
+      background-color: #00d1b2;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: bold;
+    }
+
+    /* Features Section */
+    .features {
+      padding: 80px 20px;
+      text-align: center;
+    }
+
+    .features h2 {
+      font-size: 2em;
+      margin-bottom: 10px;
+      color: #2c3e50;
+    }
+
+    .features p {
+      max-width: 700px;
+      margin: 0 auto 40px;
+      color: #555;
+    }
+
+    .feature-columns {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 40px;
+    }
+
+    .feature {
+      flex: 1 1 250px;
+      padding: 20px;
+    }
+
+    .feature h3 {
+      margin-bottom: 10px;
+      color: #34495e;
+    }
+
+    .feature p {
+      color: #777;
+      max-width: 250px;
+    }
+
+    /* Portfolio Section */
+    .portfolio {
+      background-color: #d6d2d2;
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    .portfolio h2 {
+      font-size: 1.8em;
+      margin-bottom: 10px;
+      color: #2c3e50;
+    }
+
+    .portfolio p {
+      /* margin-bottom: 40px; */
+      color: #666;
+      padding: 5px 10px;
+
+    }
+
+    .portfolio-items {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 30px;
+      margin-bottom: 40px;
+    }
+
+    .portfolio-item {
+      background-color: white;
+      border-radius: 5px;
+      overflow: hidden;
+      width: 400px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    .portfolio-item img {
+      width: 100%;
+      margin: 0;
+      padding: 0;
+      /* font-weight: bold; */
+      color: #2c3e50;
+      height: 250px;
+      /* display: block; */
+      /* object-fit: cover; */
+    }
+
+    .portfolio-thumbnails {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .portfolio-thumbnails img {
+      width: 120px;
+      height: auto;
+      border-radius: 4px;
+    }
+
+    /* Contact Section */
+    .contact {
+      padding: 80px 20px;
+      text-align: center;
+    }
+
+    .contact h2 {
+      font-size: 1.8em;
+      margin-bottom: 10px;
+      color: #2c3e50;
+    }
+
+    .contact p {
+      color: #666;
+      max-width: 600px;
+      margin: 0 auto 20px;
+    }
+
+    .contact a {
+      display: inline-block;
+      padding: 12px 25px;
+      background-color: #00d1b2;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: bold;
+    }
+
+    @media (max-width: 768px) {
+      .feature-columns,
+      .portfolio-items,
+      .portfolio-thumbnails {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .portfolio-item,
+      .feature {
+        width: 100%;
+        max-width: 400px;
+      }
+
+      .portfolio-thumbnails img {
+        width: 80%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>MADE FOR DESIGNERS</h1>
+        <p>Create your online portfolio in minutes with the professionally and lovingly designed REEN website template. Customize your site with versatile and easy to use features .</p>
+      <a href="#">GET STARTED NOW</a>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section class="features">
+    <h2>Beautiful. Clean. Responsive.</h2>
+    <p>REEN is a high-quality solution for those who want a beautiful website in no time. It’s fully responsive and will adapt itself to any mobile device. iPad, iPhone, Android, it doesn't matter. your content will always looks its absolute best.</p>
+    <div class="feature-columns">
+      <div class="feature">
+        <h3>Passion</h3>
+        <p style="text-align: justify;">Lorem ipsum dolor sit amet consectetur adipisicing elit. Rerum ipsa, nemo obcaecati inventore fuga alias! Nisi in excepturi, quia molestias vel alias omnis, quisquam consequuntur dolorum sunt neque!</p>
+      </div>
+      <div class="feature">
+        <h3>Creativity</h3>
+        <p style="text-align: justify;">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Obcaecati expedita nesciunt libero ullam assumenda et esse aliquid quos officia, doloribus, natus at maxime deserunt nisi minus aliquam! Odit!</p>
+      </div>
+      <div class="feature">
+        <h3>Quality</h3>
+        <p style="text-align: justify;">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Velit cupiditate impedit perferendis repudiandae pariatur nemo sint, dolor atque explicabo? Nisi blanditiis a id reprehenderit? Nulla fugiat praesentium commodi.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio Section -->
+  <section class="portfolio">
+    <h2>Check out our latest works</h2>
+    <p>Magnis modipase que voloratati andigen daepeditem quae te proem aut labor.</p>
+
+    <div class="portfolio-items">
+      <div class="portfolio-item">
+        <img src="./images/Halo Spartan Desktop Pc And Mac Wallpaper.jpg" alt="Grand Motel">
+        <p>Grand Motel gets an identity brushup</p>
+        <p style="font-size: 12px;">identity</p>
+      </div>
+      <div class="portfolio-item">
+        <img src="./images/halo-pictures.jpg" alt="Creative Startup">
+        <p>Fresh branding for a creative startup</p>
+      </div>
+    </div>
+
+    <div class="portfolio-thumbnails">
+      <img src="./images/pexels-pixabay-326055.jpg" alt="Work 1">
+      <img src="./images/jaat.jpeg" alt="Work 2">
+      <img src="./images/pexels-anjana-c-169994-674010.jpg" alt="Work 3">
+      <img src="./images/pexels-jovana-nesic-188639-593655.jpg" alt="Work 4">
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact">
+    <h2>Want to work with us?</h2>
+    <p>Magnis modipase que voloratati andigen daepeditem quae te proem aut labor.<br>
+       Lacaeque quiae sitlorern rest non restibusaes mais es dem tumquam.</p>
+    <a href="#">GET IN TOUCH</a>
+  </section>
+</body>
+</html>
